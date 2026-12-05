@@ -1,0 +1,1 @@
+﻿{"name":"chama-ledger","private":true,"scripts":{"db:init":"npm --prefix server run db:init","dev:server":"npm --prefix server run dev","dev:client":"npm --prefix client exec -- vite --host 0.0.0.0 --port 5173","dev":"powershell -Command \"Start-Process npm -ArgumentList '--prefix','server','run','dev'; npm --prefix client exec -- vite --host 0.0.0.0 --port 5173\""}}
